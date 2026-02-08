@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loading...</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@100..800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #fff6f8;
+      font-family: "Playpen Sans", cursive;
+      opacity: 0;
+      transition: opacity 0.6s ease;
+    }
+
+    h1 {
+      font-size: 40px;
+      color: #ff6f9e;
+      margin-top: 20px;
+    }
+
+    .sticker {
+      width: 250px;
+    }
+
+    .loading-icon {
+      width: 50px;
+      height: 50px;
+      border: 5px solid #ff6f9e;
+      border-top: 5px solid #fff;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+      margin-top: 20px;
+    }
+
+    @keyframes spin {
+      0% { transform: rotate(0deg);}
+      100% { transform: rotate(360deg);}
+    }
+  </style>
+</head>
+<body>
+
+  <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3dTAyNm5pZ2pvend4b24xNDhyeXl5YWMweHI3aGNjZDg1ZXZ2M3YxNSZlcD12MV9zdGlja2Vyc19yZWxhdGVkJmN0PXM/PpuhdY1xUREnLJxg8t/giphy.gif"
+       alt="loading sticker" class="sticker">
+
+  <h1>loading...</h1>
+
+  <div class="loading-icon"></div>
+
+  <script src="script.js"></script>
+
+  <script>
+  // fade-in عند التحميل
+  window.onload = () => {
+    document.body.style.opacity = 1;
+
+    // بعد 5 ثواني الانتقال للصفحة النهائية
+    setTimeout(() => {
+      // fade-out
+      document.body.style.opacity = 0;
+      setTimeout(() => {
+        window.location.href = "final.html"; // استبدل باسم الصفحة النهائية
+      }, 600); // نفس مدة fade-out
+    }, 5000); // 5000ms = 5 ثواني
+  };
+</script>
+
+</body>
+</html>

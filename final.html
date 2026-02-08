@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>will u?</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@300..800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ===== Body ===== */
+    body {
+      font-family: 'Playpen Sans', sans-serif;
+      background: #fff6f8;
+      margin: 0;
+      padding: 50px 40px;
+      color: #333;
+      line-height: 1.8;
+      font-size: 20px; /* أكبر حجم للنص */
+      font-weight: 600;
+      opacity: 0;      /* للfade-in */
+      transform: translateY(20px); /* حركة بسيطة للداخل */
+      transition: opacity 1s ease, transform 1s ease;
+    }
+
+    /* ===== Container ===== */
+    .container {
+      max-width: 1000px; /* الصفحة ممتدة، مش ضيقة */
+      margin: auto;
+    }
+
+    /* ===== Sticker ===== */
+    .sticker {
+      display: block;
+      margin: 0 auto 40px auto;
+      max-width: 300px;
+      width: 100%;
+    }
+
+    /* ===== Message Text ===== */
+    .message {
+      white-space: pre-wrap;
+      text-align: justify; /* ترتيب أفضل للنص */
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <img 
+      src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbnliYzhzdmNpZ3h1eW50M2s0cHN6Ynl5bXNmdzk1NnhkNGlxMjBzbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/JRJZf6WQZhuGHWmwhn/giphy.gif"
+      alt="sticker"
+      class="sticker"
+    >
+
+    <p class="message">
+If I could give you one thing in this life, it would be the ability to see yourself through my eyes. Only then would you truly understand how extraordinary you are to me, how deeply you matter, and how effortlessly you have become a part of my world.
+
+I miss you more than I ever thought I could. I catch myself thinking of you constantly, in the quiet moments and in the middle of ordinary days. Every moment apart stretches longer than it should, and each day without you only sharpens that sense of absence. Not having you near reminds me just how much you mean to me, how profoundly you have touched my heart. Until the moment we are together again, know that you are always with me in thought, and that my missing you goes far beyond what words can properly hold.
+
+I love us.
+I love how two hearts that once wandered in silence found a rhythm that feels like home. I love how every laugh, every tear, every unspoken glance we share becomes part of a story too delicate to be explained, yet too powerful to be ignored. I love how our souls lean towards each other even across distance, how your presence lingers within me like a quiet warmth, reminding me that love is not only about you or me, but about what we create together. We find meaning in the smallest things, poetry in the ordinary, and even our silences speak a language only we understand. Every tomorrow feels gentler knowing it will carry pieces of what we have already built. Loving you is not merely a choice to me; it is the most beautiful inevitability my heart has ever known.
+
+Let me tell you something true, I will love you always.
+I know it may sound impossible, but you are the end of my journey, the place I was always meant to reach. There is no alternative path, no one who could ever take your place. You are everything I want, everything I need. I have given you all of me. my heart, my soul, my future. I am entirely yours, without hesitation or reserve. You are my one, my constant, my forever.
+
+hmm, anyways..                                                           
+Will you be my Valentine?
+ 
+   </p>
+
+  </div>
+
+  <script>
+    // fade-in + slight slide-up عند تحميل الصفحة
+    window.onload = () => {
+      document.body.style.opacity = 1;
+      document.body.style.transform = 'translateY(0)';
+    };
+  </script>
+
+</body>
+</html>

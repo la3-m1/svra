@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>..</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@100..800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body style="opacity:0; transition: opacity 0.6s ease;">
+
+  <div class="container">
+    <h1>hey love! i wanna say somthing</h1>
+
+    <!-- الملصق المتحرك -->
+    <img id="mainSticker" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExazQ3Yno4NjBnOThlNXo2cjZzbGFibGV1aTc1b3g0ZXk0cnFyNmZ0aCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/dtLSfOASBonBFCuej7/giphy.gif"
+         alt="sticker" class="sticker">
+
+    <p class="question">you wanna know?</p>
+
+    <div class="buttons">
+      <button class="yes" id="yesBtn">yes</button>
+      <button class="no" id="noBtn">no</button>
+    </div>
+  </div>
+
+  <!-- Overlay للانتقالات -->
+  <div id="fadeOverlay"></div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
